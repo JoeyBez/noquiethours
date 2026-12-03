@@ -10,7 +10,8 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "publishSite": "git add . && git commit -m \"Deployment\" && git push origin main" 
   },
   "dependencies": {
     "react": "^19.3.1",

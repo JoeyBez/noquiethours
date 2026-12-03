@@ -5,7 +5,7 @@ function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
-        <Route path='/' element={<p>home</p>} />
+        <Route path='/' element={<p>yp</p>} />
       </Routes>
     </BrowserRouter>
   )
